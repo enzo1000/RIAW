@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\emartinez\Desktop\Ray Tracing IOWD\RTIOWeekend\build\CMakeFiles\c06c64da873cd478060cd2696f1265dc\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6F637E2A-37D9-3031-9574-B3F7022830C5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

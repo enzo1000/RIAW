@@ -1,0 +1,3 @@
+C:/Users/emartinez/Desktop/Ray Tracing IOWD/RTIOWeekend/build/CMakeFiles/inOneWeekend.dir
+C:/Users/emartinez/Desktop/Ray Tracing IOWD/RTIOWeekend/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/emartinez/Desktop/Ray Tracing IOWD/RTIOWeekend/build/CMakeFiles/ZERO_CHECK.dir

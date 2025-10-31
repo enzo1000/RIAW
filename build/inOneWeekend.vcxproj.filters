@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\emartinez\Desktop\Ray Tracing IOWD\RTIOWeekend\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\emartinez\Desktop\Ray Tracing IOWD\RTIOWeekend\src\vec3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\emartinez\Desktop\Ray Tracing IOWD\RTIOWeekend\src\color.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\emartinez\Desktop\Ray Tracing IOWD\RTIOWeekend\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{2D522039-7D97-3CFF-90B1-F2A5D5B5E8B2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7BE7D1AA-5082-334F-A7EA-EA47DFC2E262}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
